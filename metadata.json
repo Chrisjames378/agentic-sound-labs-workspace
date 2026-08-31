@@ -1,0 +1,6 @@
+{
+  "name": "Agentic Sound Labs Workspace",
+  "description": "6x Multi-Agent Audio Infrastructure, Loop Workspace, Pukekohe Studio Roadmap & NZ Grant Compliance Hub",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
